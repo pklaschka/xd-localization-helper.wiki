@@ -40,11 +40,11 @@ Initializes the helper. Must be completed before calling [LocalizationHelper.get
 **Kind**: static method of [<code>LocalizationHelper</code>](#exp_module_xd-localization-helper--LocalizationHelper)  
 **Returns**: <code>Promise.&lt;boolean&gt;</code> - Promise that resolves when the translations loaded successfully (resolves to true if it was successful)  
 
-| Param | Default | Description |
-| --- | --- | --- |
-| [translationFolderLocation] | <code>&#x27;lang&#x27;</code> | The translation folder name (in the plugin folder) |
-| [config] |  | Further configuration |
-| [config.overrideLanguage] | <code></code> | Overrides the language (to use another translation instead of the app's UI language) |
+| Param | Type | Default | Description |
+| --- | --- | --- | --- |
+| [translationFolderLocation] | <code>string</code> | <code>&quot;&#x27;lang&#x27;&quot;</code> | The translation folder name (in the plugin folder) |
+| [config] | <code>Object</code> |  | Further configuration |
+| [config.overrideLanguage] | <code>string</code> | <code>null</code> | Overrides the language (to use another translation instead of the app's UI language) |
 
 <a name="module_xd-localization-helper--LocalizationHelper.get"></a>
 
@@ -58,6 +58,6 @@ Gets the correct string for a key
 - An error if neither a translation nor a default value for the key are specified
 
 
-| Param | Description |
-| --- | --- |
-| key | The key of the string |
+| Param | Type | Description |
+| --- | --- | --- |
+| key | <code>string</code> | The key of the string |
