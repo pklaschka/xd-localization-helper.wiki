@@ -1,6 +1,4 @@
-<a name="module_xd-localization-helper"></a>
-
-## xd-localization-helper
+## <a name="module_xd-localization-helper"></a>xd-localization-helper
 The xd-localization-helper module
 
 
