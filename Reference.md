@@ -1,5 +1,5 @@
 ## LocalizationHelper
-**Kind**: member of the `xd-localization-helper` module
+**Kind**: static member of the `xd-localization-helper` module
 
 * [LocalizationHelper](#LocalizationHelper)
     * [new LocalizationHelper()](#new_LocalizationHelper_new)
@@ -10,9 +10,6 @@
     * [.get(key)](#LocalizationHelper.get) ⇒ <code>string</code>
 
 <a name="new_LocalizationHelper_new"></a>
-
-### new LocalizationHelper()
-The main LocalizationHelper class
 
 <a name="LocalizationHelper.lang"></a>
 
