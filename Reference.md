@@ -40,7 +40,7 @@ Initializes the helper. Must be completed before calling [LocalizationHelper.get
 
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
-| [translationFolderLocation] | <code>string</code> | <code>&quot;&#x27;lang&#x27;&quot;</code> | The translation folder name (in the plugin folder) |
+| [translationFolderLocation] | <code>string</code> | <code>&#x27;lang&#x27;</code> | The translation folder name (in the plugin folder) |
 | [config] | <code>Object</code> |  | Further configuration |
 | [config.overrideLanguage] | <code>string</code> | <code>null</code> | Overrides the language (to use another translation instead of the app's UI language) |
 
