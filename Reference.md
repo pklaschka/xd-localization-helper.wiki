@@ -1,4 +1,6 @@
-## <a name="module_xd-localization-helper"></a>xd-localization-helper
+<a name="module_xd-localization-helper"></a>
+
+## xd-localization-helper
 The xd-localization-helper module
 
 
@@ -36,11 +38,12 @@ Determines if the current language has a translation (in general, not for a spec
 Initializes the helper. Must be completed before calling [LocalizationHelper.get](LocalizationHelper.get)
 
 **Kind**: static method of [<code>LocalizationHelper</code>](#exp_module_xd-localization-helper--LocalizationHelper)  
-**Returns**: <code>Promise.&lt;boolean&gt;</code> - Promise that resolves when the translations loaded successfully (resolves to true if it was successful)  
+**Returns**: <code>Promise.&lt;boolean&gt;</code> - Promise that resolves when the translations loaded successfully
+(resolves to true if it was successful)  
 
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
-| [translationFolderLocation] | <code>string</code> | <code>&#x27;lang&#x27;</code> | The translation folder name (in the plugin folder) |
+| [translationFolderLocation] | <code>string</code> | <code>&quot;&#x27;lang&#x27;&quot;</code> | The translation folder name (in the plugin folder) |
 | [config] | <code>Object</code> |  | Further configuration |
 | [config.overrideLanguage] | <code>string</code> | <code>null</code> | Overrides the language (to use another translation instead of the app's UI language) |
 
@@ -59,3 +62,4 @@ Gets the correct string for a key
 | Param | Type | Description |
 | --- | --- | --- |
 | key | <code>string</code> | The key of the string |
+
